@@ -13,7 +13,7 @@ wheels = [
 
 [[package]]
 name = "yelling"
-version = "2026.12.0.dev2"
+version = "2026.12.0.dev3"
 source = { editable = "." }
 
 [package.dev-dependencies]

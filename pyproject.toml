@@ -1,7 +1,7 @@
 [project]
 name = "yelling"
-version = "2026.12.0.dev2"
-description = "A tool that helps you yell in smallcaps"
+version = "2026.12.0.dev3"
+description = "ᴀ ᴛᴏᴏʟ ᴛʜᴀᴛ ʜᴇʟᴘꜱ ʏᴏᴜ ʏᴇʟʟ ɪɴ ꜱᴍᴀʟʟᴄᴀᴘꜱ"
 readme = "README.md"
 authors = [
     { name = "Wayne Werner", email = "wayne+yelling@waynewerner.com" }
